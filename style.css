@@ -1,1 +1,46 @@
-あ
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: sans-serif;
+  background: linear-gradient(135deg, #182848, #4b6cb7);
+  color: white;
+}
+
+.title-screen {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  padding: 20px;
+}
+
+h1 {
+  font-size: clamp(40px, 10vw, 72px);
+  margin-bottom: 10px;
+  text-shadow: 3px 3px 8px #000;
+}
+
+p {
+  font-size: 22px;
+}
+
+button {
+  margin-top: 40px;
+  padding: 18px 45px;
+  font-size: 22px;
+  font-weight: bold;
+  color: white;
+  background: #e74c3c;
+  border: 3px solid white;
+  border-radius: 12px;
+  cursor: pointer;
+}
+
+button:active {
+  transform: scale(0.95);
+}
